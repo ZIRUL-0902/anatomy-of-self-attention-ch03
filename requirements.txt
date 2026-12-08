@@ -1,0 +1,11 @@
+# Notebook numerical runtime
+numpy>=1.24,<3
+ipywidgets>=8,<9
+
+# Notebook plots and standalone scientific figure
+matplotlib>=3.7,<4
+
+# Local format validation and fresh-kernel execution
+nbformat>=5.9,<6
+nbclient>=0.9,<1
+ipykernel>=6.25,<8
